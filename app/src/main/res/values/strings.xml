@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gallery Flow</string>
+    <string name="tab_flow">Flow</string>
+    <string name="tab_library">Library</string>
+    <string name="nav_flow">Flow</string>
+    <string name="nav_library">Library</string>
+    <string name="permission_storage_title">Access Your Photos</string>
+    <string name="permission_storage_message">Gallery Flow needs access to your photos to create cinematic exhibitions.</string>
+    <string name="permission_grant">Grant Access</string>
+    <string name="no_photos">No photos found on this device</string>
+    <string name="no_exhibitions">Curating your exhibitions…</string>
+    <string name="curating">Working on your exhibition…</string>
+    <string name="immersive_hint">Tap to reveal controls</string>
+</resources>
