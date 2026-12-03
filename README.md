@@ -71,6 +71,28 @@ Gallery Flow 是一款原生 Android 影像策展应用。它从系统图库读�
   <sub>DeepSeek API Key 与 Base URL 可在应用内直接配置</sub>
 </p>
 
+### 更多界面细节
+
+<p align="center">
+  <a href="docs/screenshots/01-onboarding.png"><img src="docs/screenshots/01-onboarding.png" width="18%" alt="首次引导"></a>
+  <a href="docs/screenshots/02-library-selection.png"><img src="docs/screenshots/02-library-selection.png" width="18%" alt="图库多选"></a>
+  <a href="docs/screenshots/03-create-exhibition.png"><img src="docs/screenshots/03-create-exhibition.png" width="18%" alt="新建展览"></a>
+  <a href="docs/screenshots/04-flow.png"><img src="docs/screenshots/04-flow.png" width="18%" alt="Flow 封面流"></a>
+  <a href="docs/screenshots/05-gallery.png"><img src="docs/screenshots/05-gallery.png" width="18%" alt="空间画廊"></a>
+</p>
+
+<p align="center">
+  <sub>首次引导 · 图库多选 · 新建展览 · Flow 封面流 · 空间画廊</sub>
+</p>
+
+<p align="center">
+  <a href="docs/screenshots/06-settings.png"><img src="docs/screenshots/06-settings.png" width="42%" alt="语言、主题、自动滚动与字体设置"></a>
+</p>
+
+<p align="center">
+  <sub>语言、主题色、自动滚动、字体与 API 服务设置</sub>
+</p>
+
 ## 核心功能
 
 ### 1. 两种策展方式
