@@ -37,23 +37,38 @@ Gallery Flow 是一款原生 Android 影像策展应用。它从系统图库读�
 ## 界面预览
 
 <p align="center">
-  <a href="docs/screenshots/01-onboarding.png"><img src="docs/screenshots/01-onboarding.png" width="18%" alt="引导页"></a>
-  <a href="docs/screenshots/02-library-selection.png"><img src="docs/screenshots/02-library-selection.png" width="18%" alt="图库多选"></a>
-  <a href="docs/screenshots/03-create-exhibition.png"><img src="docs/screenshots/03-create-exhibition.png" width="18%" alt="新建展览"></a>
-  <a href="docs/screenshots/04-flow.png"><img src="docs/screenshots/04-flow.png" width="18%" alt="Flow 封面流"></a>
-  <a href="docs/screenshots/05-gallery.png"><img src="docs/screenshots/05-gallery.png" width="18%" alt="空间画廊"></a>
+  <a href="docs/screenshots/00-gallery-flow-overview.jpg">
+    <img src="docs/screenshots/00-gallery-flow-overview.jpg" width="100%" alt="Gallery Flow 产品界面总览">
+  </a>
 </p>
 
 <p align="center">
-  <sub>引导 · 图库策展 · 新建展览 · Flow 封面流 · 空间画廊</sub>
+  <sub>Flow 封面流 · 空间画廊 · 色彩与音乐控制 · 新建展览 · AI 与个性化设置</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <a href="docs/screenshots/01-flow-and-gallery.jpg">
+        <img src="docs/screenshots/01-flow-and-gallery.jpg" width="100%" alt="Flow 封面流、空间画廊与色彩控制">
+      </a>
+      <p align="center"><sub>Flow 封面流 · 空间画廊 · 色温、饱和度、亮度、暗角与颗粒控制</sub></p>
+    </td>
+    <td width="42%" valign="top">
+      <a href="docs/screenshots/02-curation-and-settings.jpg">
+        <img src="docs/screenshots/02-curation-and-settings.jpg" width="100%" alt="音乐、展览创建、API 与自动滚动设置">
+      </a>
+      <p align="center"><sub>本地音乐 · 展览编辑 · API 设置 · 自动滚动与字体</sub></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <a href="docs/screenshots/03-api-settings.jpg"><img src="docs/screenshots/03-api-settings.jpg" width="46%" alt="DeepSeek API Key 与基础 URL 设置"></a>
 </p>
 
 <p align="center">
-  <a href="docs/screenshots/06-settings.png"><img src="docs/screenshots/06-settings.png" width="42%" alt="设置页"></a>
-</p>
-
-<p align="center">
-  <sub>语言、主题、自动滚动、字体与 AI 服务设置</sub>
+  <sub>DeepSeek API Key 与 Base URL 可在应用内直接配置</sub>
 </p>
 
 ## 核心功能
@@ -339,7 +354,7 @@ GalleryFlow/
 - UI 与交互：Jetpack Compose、Material 3
 - 图片加载：Coil
 - AI 策展：DeepSeek API
-- README 演示照片来自 [Unsplash](https://unsplash.com/)，仅用于产品界面展示
+- 界面截图与演示照片由项目作者提供，仅用于产品展示
 
 ---
 
